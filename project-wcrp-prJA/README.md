@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24150823.svg)](https://doi.org/10.5281/zenodo.24150823)
+
 ## WCRP prJA
 
 The [common event attribution and assessment (CEAA) project](https://www.wcrp-climate.org/epesc-wg3/epesc-wg3-ceaa)
